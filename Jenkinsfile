@@ -9,7 +9,7 @@ pipeline {
     stages {
         stage('Pull from GitHub') {
             steps {
-                git branch: 'main', url: 'https://github.com/<your-username>/<your-repo>.git'
+                git branch: 'main', url: 'https://github.com/Amanrajraw0/website_for_task06.git'
             }
         }
 
